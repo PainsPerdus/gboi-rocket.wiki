@@ -10,6 +10,7 @@ Each 8x16 tile takes up 32 bytes of memory
 (+3 frames)
 - attack animation
 (+1 frame)
+
 Total : 320
 ### Fly
 8x19 : 1 frame = 32 bytes
@@ -22,6 +23,7 @@ Total : 64 bytes
 (2 frames)
 - attack animation 
 (5 frames)
+
 Total : 448 bytes
 
 ## background tiles
@@ -32,6 +34,7 @@ Each background tile is 16x16 : 32 bytes
 - holes (4 textures for continuity)
 - chest (2 tiles for opening animation)
 - item pedestal 
+
 Total : 416 bytes
 
 ## Interface elements
