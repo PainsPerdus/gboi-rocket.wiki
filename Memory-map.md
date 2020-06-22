@@ -22,3 +22,16 @@ Total : 64 bytes
 (2 frames)
 - attack animation 
 (5 frames)
+Total : 448 bytes
+
+## background tiles
+Each background tile is 16x16 : 32 bytes
+- walls (3 variants)
+- doors split in 2 tiles
+- rocks (3 variants)
+- holes (4 textures for continuity)
+- chest (2 tiles for opening animation)
+- item pedestal 
+Total : 416 bytes
+
+## Interface elements
