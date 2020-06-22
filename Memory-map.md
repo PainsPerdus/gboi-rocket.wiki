@@ -12,7 +12,7 @@ Each 8x16 tile takes up 32 bytes of memory
 (+1 frame)
 
 Total : 320
-### Fly
+## Fly
 8x19 : 1 frame = 32 bytes
 - Idle animation
 (2 frames)
