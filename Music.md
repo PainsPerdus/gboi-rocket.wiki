@@ -1,5 +1,7 @@
 The music format is custom and uses the following structure :
 
+## File header :
+
 | Offset | Size   | Content                            |
 |--------|--------|------------------------------------|
 |  0x00  | 0x02   | Scale descriptor pointer channel 1 |
@@ -8,7 +10,8 @@ The music format is custom and uses the following structure :
 |  ...   | ...    | Channel n                          |
 |  END   | 0x02   | 0xFFFF                             |
 
-Scale descriptor :
+## Scale descriptor : 
+> The order is little endian.
 
 | Offset | Size   | Content                                   |
 |--------|--------|-------------------------------------------|
@@ -19,7 +22,8 @@ Scale descriptor :
 
 Flags : | SILENCE | reserved | reserved | reserved | reserved |
 
-Timings descriptor : T = X/4096 s.
+## Timings descriptor : 
+> T = X/4096 s.
 
 | Offset | Size   | Content          |
 |--------|--------|------------------|
@@ -28,7 +32,7 @@ Timings descriptor : T = X/4096 s.
 |  ..    | 0x02   | 16 bit length n  |
 |  0x1E  | 0x02   | 16 bit length 15 |
 
-Melody : table
+## Melody table :
 
 | Offset | Size   | Content                               |
 |--------|--------|---------------------------------------|
