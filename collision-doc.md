@@ -1,51 +1,8 @@
-# Hardware Spec
-
-## Mapping
-
-### Global variables
-
-Global variables of the game.
-
-| Label | Size |  Description  |
-| ------------- | ---------- | ----------- |
-| RacketLY | 1 byte | Y position of the left racket  |
-| RacketRY | 1 byte | Y position of the right racket |
-| BallX    | 1 byte | X position of the ball |
-| BallY| 1 byte| Y position of the ball|
-| SpeedX| 1 byte| X speed of the ball|
-| SpeedY| 1 byte| Y speed of the ball|
-| hitboxs_width[2]| 2*1 bytes| Array of the hitboxs width|
-| hitboxs_height[2]| 2*1 bytes| Array of the hitboxs height|
-
-### Collision function structs
-Structs for the collision function.
-
-#### point
-
-| Label | Size |  Description  |
-| ------------- | ---------- | ----------- |
-| x | 1 byte | abscissa of the point |
-| y | 1 byte | ordinate of the point |
-
-
-### Collision function variables
-
-Variables for the collision function.
-
-| Label | Size/Struct |  Description  |
-| ------------- | ---------- | ----------- |
-| p.1 | point | Left Top corner of the first element checked |
-| p.2 | point | Left Top corner of the second element checked |
-| hitbox1 | 1 bytes| Id of the hitbox of the first element checked|
-| hitbox2 | 1 bytes| Id of the hitbox of the second element checked|
-| p_RD.1 | point | Right Down corner of the first element checked |
-| p_RD.2 | point | Right Down corner of the second element checked |
-
 # Collisions
 
 ## Collision function
 
-This is a first draft for a collision function.
+This is the first draft for a collision function.
 
 ### Label:
 
@@ -74,6 +31,22 @@ This is a first draft for a collision function.
 | hl | register | 2 bytes |
 | collision_.p.1 | fixed address | point |
 | collision_.p.2 | fixed address | point |
+
+### Global variables used
+
+| Label | Size |  Description  |
+| ------------- | ---------- | ----------- |
+| hitboxs_width[2]| 2*1 bytes| Array of the hitboxes width |
+| hitboxs_height[2]| 2*1 bytes| Array of the hitboxes height |
+
+### Struct used
+
+#### point
+
+| Label | Size |  Description  |
+| ------------- | ---------- | ----------- |
+| x | 1 byte | abscissa of the point |
+| y | 1 byte | ordinate of the point |
 
 ### Reserved memory:
 
