@@ -32,3 +32,4 @@ Melody : table
 |--------|--------|---------------------------------------|
 |  0x00  | 0x02   | 16 bit length                         |
 |  0x02  | 0x01   | 4bits scale entry; 4bits timing entry |
+|  ...   | ...    | ...                                   |
