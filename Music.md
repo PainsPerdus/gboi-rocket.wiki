@@ -17,6 +17,8 @@ Scale descriptor :
 |  ..    | 0x02   | 5 bits flags ,  11 bits frequency note n  |
 |  0x1E  | 0x02   | 5 bits flags ,  11 bits frequency note 15 |
 
+Flags : | SILENCE | reserved | reserved | reserved | reserved |
+
 Timings descriptor : T = X/4096 s.
 
 | Offset | Size   | Content          |
