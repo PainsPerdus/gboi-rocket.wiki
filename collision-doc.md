@@ -39,7 +39,7 @@ This is the first draft for a collision function.
 | hitboxs_width[2]| 2*1 bytes| Array of the hitboxes width |
 | hitboxs_height[2]| 2*1 bytes| Array of the hitboxes height |
 
-### Struct used
+### Global structs used
 
 #### point
 
