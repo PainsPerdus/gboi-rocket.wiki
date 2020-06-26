@@ -21,3 +21,11 @@ Each square is encoded in a 4 bit value.
 | 5     | Heart           |
 | 6     | Chest           |
 | 15    | Ennemy          |
+
+## Room types
+| Value | Type            |
+|-------|-----------------|
+| 0     | Normal          |
+| 1     | Item            |
+| 2     | Boss            |
+| 4     | Start           |
