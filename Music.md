@@ -4,9 +4,10 @@ The music format is custom and uses the following structure :
 
 | Offset | Size   | Content                            |
 |--------|--------|------------------------------------|
-|  0x00  | 0x02   | Scale descriptor pointer channel 1 |
-|  0x02  | 0x02   | Timing descriptor pointer channel 1|
-|  0x04  | 0x02   | Melody table pointer channel 1     |
+|  0x00  | 0x02   | 16 bit boundary channel 1          |
+|  0x02  | 0x02   | Scale descriptor pointer channel 1 |
+|  0x04  | 0x02   | Timing descriptor pointer channel 1|
+|  0x06  | 0x02   | Melody table pointer channel 1     |
 |  ...   | ...    | Channel n                          |
 |  END   | 0x02   | 0xFFFF                             |
 
@@ -36,6 +37,5 @@ Flags : | SILENCE | reserved | reserved | reserved | reserved |
 
 | Offset | Size   | Content                               |
 |--------|--------|---------------------------------------|
-|  0x00  | 0x02   | 16 bit length                         |
 |  0x02  | 0x01   | 4bits scale entry; 4bits timing entry |
 |  ...   | ...    | ...                                   |
