@@ -1,5 +1,10 @@
 # Room List
 Each room is represented on 3 bytes.
+| Offset | Size   | Content |
+| ------ | ------ | ------- |
+| 0x0 | 1 byte | Number of rooms in the map |
+| 0x1 | 10 bytes | Room 1 |
+| ... | ... | Room n |
 
 ## Room format
 | Offset | Size   | Content |
