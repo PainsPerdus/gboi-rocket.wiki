@@ -20,6 +20,7 @@ Each square is encoded in a 4 bit value.
 | 4     | Key             |
 | 5     | Heart           |
 | 6     | Chest           |
+| 7     | Stairs          |
 | 15    | Ennemy          |
 
 ## Room types
